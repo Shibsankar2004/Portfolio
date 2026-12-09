@@ -27,7 +27,6 @@ const roles = [
   "Software Developer",
   "Front-end Developer",
   "Back-end Developer",
-  "React Developer",
   "AI/ML Developer",
 ];
 const glowVariants = {
