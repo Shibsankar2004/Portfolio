@@ -11,9 +11,9 @@ import {
   SiTailwindcss,
   SiFastapi,
   SiPython,
-  SiDocker,
+ // SiDocker,
   SiMongodb,
-  SiAngular,
+  //SiAngular,
   SiNodedotjs,
   SiExpress,
   SiMysql,
@@ -37,8 +37,8 @@ export default function Skills() {
   { icon: <SiMysql />, name: "MySQL", category: "Database" },
   { icon: <SiPython />, name: "Python", category: "Programming" },
   { icon: <SiFastapi />, name: "FastAPI", category: "Backend" },
-  { icon: <SiDocker />, name: "Docker", category: "Tools" },
-  { icon: <SiAngular />, name: "Angular", category: "Frontend" },
+  //{ icon: <SiDocker />, name: "Docker", category: "Tools" },
+ // { icon: <SiAngular />, name: "Angular", category: "Frontend" },
 ];
 const repeated=[...skills, ...skills]
 
